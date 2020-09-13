@@ -25,7 +25,17 @@ ARM下面开源工具，支持OpenGL和OpenGL ES全量录制/回放工具，能�
 
 
 
-* GAPID、AGI：   
+* GAPID：
+
+基本信息：由google提供的开源工具，用于pc和手机android系统上gpu调试用的，与renderdoc类似，支持opengl，opengl es和vulkan等API标准
+
+实现原理：
+
+* AGI：  
+
+基本信息：在GAPID基础上进行开发，针对android gpu调试专门分离出来的
+
+实现原理： 
 
 
 
